@@ -39,6 +39,7 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
 
 ## Build steps
 - Build O3DE on Windows PC with your project as usual. For details refer to the [User Guide Build page](https://www.o3de.org/docs/user-guide/build/).
+- Run Asset Processor and wait for all the assets to be processed.
 
 ## Running OpenXR with the Editor
 - Connect Meta Quest 2 to the PC and [launch Quest Link](https://www.meta.com/en-gb/help/quest/articles/headsets-and-accessories/oculus-link/connect-link-with-quest-2/).
@@ -59,7 +60,9 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
 
 ## Build steps
 - Download the [Oculus OpenXR Mobile SDK](https://developer.oculus.com/downloads/native-android/) and unzip it inside `OpenXRVk` gem in the following folder `OpenXRVk\External\OculusOpenXRMobileSDK`.
+- Make sure to indicate an [initial level](https://docs.o3de.org/docs/user-guide/build/distributable-engine/#optional-create-and-load-an-initial-level) to load.
 - Build Android using `--oculus-project` option if the target device is Meta Quest 2.
+- Run Asset Processor and wait for all the assets to be processed.
 
 > **Note**
 >
@@ -68,5 +71,3 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
 ## Running app
 - Connect Meta Quest 2 to the PC and deploy android build as usual.
 - Run app with the command line options `-openxr=enable` <-- Not possible at the moment without changing code! Urgent to fix!
-  > **Note**
-  > Make sure to indicate an [initial level](https://docs.o3de.org/docs/user-guide/build/distributable-engine/#optional-create-and-load-an-initial-level) to load.
