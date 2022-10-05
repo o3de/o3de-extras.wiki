@@ -1,12 +1,12 @@
-> **Note**
->
-> This page is work in progress...
->
-> `XR` and `OpenXRVk` gems are still in **experimental** phase and in early stages of development. Features, workflows, APIs and code are subject to change.
+**This page is work in progress**
 
 OpenXR is a royalty-free, open standard that provides high-performance access to Augmented Reality (AR) and Virtual Reality (VR)—collectively known as XR—platforms and devices. OpenXR can be seen as a mechanism for interacting with VR/AR systems in a platform-agnostic way.
 
-The gems `XR` and `OpenXRVk` provide an integration of OpenXR library into O3DE. `XR` gem is an abstraction layer for any XR platform and `OpenXRVk` gem provides an OpenXR implementation using Vulkan as render backend.
+The gems [XR](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Gems/XR) and [OpenXRVk](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Gems/OpenXRVk) provide an integration of OpenXR library into O3DE. `XR` gem is an abstraction layer for any XR platform and `OpenXRVk` gem provides an OpenXR implementation using Vulkan as render backend.
+
+> **IMPORTANT**
+>
+> `XR` and `OpenXRVk` gems are in early stages of development and considered in **experimental** phase . Features, workflows, APIs and code are subject to change.
 
 # Features
 - O3DE supports running OpenXR in two ways:
@@ -25,39 +25,40 @@ The gems `XR` and `OpenXRVk` provide an integration of OpenXR library into O3DE.
 
 # How to set up the environment
 
-- Sync to o3de repo
-- Sync to o3de-extras repo
-- Register `XR` and `OpenXRVk` gems within O3DE
+- Set up [o3de](https://github.com/o3de/o3de) from GitHub. For details refer to [Setting up O3DE from GitHub](https://o3de.org/docs/welcome-guide/setup/setup-from-github/).
+- Set up [o3de-extras](https://github.com/aws-lumberyard-dev/o3de-extras) from GitHub. For details refer to [O3DE-Extras readme](https://github.com/aws-lumberyard-dev/o3de-extras#readme).
+- Register `XR` and `OpenXRVk` gems within O3DE: `scripts\o3de.bat register -gp <your path to o3de-extras>/Gems/<gem name>`
 
 # How to enable XR gems
 
-- Enable `XR` and `OpenXRVk` gems in your project as usual.
-- There is a sample project [here](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Projects/OpenXRTest) called `OpenXRTest` which is already setup with `XR` and `OpenXRVk` gems enabled and provides a level called `XR_Office`.
+Once the gems are registered within O3DE you can enable `XR` and `OpenXRVk` gems in your project as usual with project manager or command line. For details refer to [Adding and Removing Gems](https://www.o3de.org/docs/user-guide/project-config/add-remove-gems/).
+
+The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Projects/OpenXRTest) is already setup with `XR` and `OpenXRVk` gems enabled and provides a test level called `XR_Office`.
 
 # How to build and run OpenXR using tethered connection
 
 ## Build steps
-- Build PC as usual.
+- Build O3DE on Windows PC with your project as usual. For details refer to the [User Guide Build page](https://www.o3de.org/docs/user-guide/build/).
 
 ## Running OpenXR with the Editor
-- Connect Meta Quest 2 to the PC and enable Link mode.
-- Run Editor with the command line options `-rhi=vulkan -openxr=enable`
+- Connect Meta Quest 2 to the PC and [launch Quest Link](https://www.meta.com/en-gb/help/quest/articles/headsets-and-accessories/oculus-link/connect-link-with-quest-2/).
+- From command line run the Editor with the following options: `<your project build path>/bin/profile> Editor.exe -rhi=vulkan -openxr=enable`
 - Open a level.
-- Enter game mode.
+- Enter game mode pressing `Ctrl+G`.
 - The level will be rendered in both PC and Meta Quest 2.
-- Pressing ESC key will exit game mode and stop rendering on Meta Quest 2.
+- Pressing `ESC` will exit game mode and stop rendering on Meta Quest 2.
 
 ## Running OpenXR with Game launcher
-- Connect Meta Quest 2 to the PC and enable Link mode.
-- Run game launcher with the command line options `-rhi=vulkan -openxr=enable`
+- Connect Meta Quest 2 to the PC and [launch Quest Link](https://www.meta.com/en-gb/help/quest/articles/headsets-and-accessories/oculus-link/connect-link-with-quest-2/).
+- From command line run the Game Launcher with the following options: `<your project build path>/bin/profile> <ProjectName>.GameLauncher.exe -rhi=vulkan -openxr=enable`
   > **Note**
-  > Make sure a setreg file indicates the start up level.
-- The level will be executed in both PC and Meta Quest 2.
+  > Make sure to indicate an [initial level](https://docs.o3de.org/docs/user-guide/build/distributable-engine/#optional-create-and-load-an-initial-level) to load.
+- The level will be rendered in both PC and Meta Quest 2.
 
 # How to build and run OpenXR natively on Meta Quest 2
 
 ## Build steps
-- Download the [Oculus OpenXR Mobile SDK](https://developer.oculus.com/downloads/native-android/) and unzip it here `OpenXRVk\External\OculusOpenXRMobileSDK`.
+- Download the [Oculus OpenXR Mobile SDK](https://developer.oculus.com/downloads/native-android/) and unzip it inside `OpenXRVk` gem in the following folder `OpenXRVk\External\OculusOpenXRMobileSDK`.
 - Build Android using `--oculus-project` option if the target device is Meta Quest 2.
 
 > **Note**
@@ -68,4 +69,4 @@ The gems `XR` and `OpenXRVk` provide an integration of OpenXR library into O3DE.
 - Connect Meta Quest 2 to the PC and deploy android build as usual.
 - Run app with the command line options `-openxr=enable` <-- Not possible at the moment without changing code! Urgent to fix!
   > **Note**
-  > Make sure a setreg file indicates the start up level.
+  > Make sure to indicate an [initial level](https://docs.o3de.org/docs/user-guide/build/distributable-engine/#optional-create-and-load-an-initial-level) to load.
