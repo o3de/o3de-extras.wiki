@@ -28,7 +28,7 @@ The gems `XR` and `OpenXRVk` provide an integration of OpenXR library into O3DE.
 
 - Enable `XR` and `OpenXRVk` gems in your project as usual.
 
-# How to build and run on tethered connection mode
+# How to build and run OpenXR using tethered connection
 
 ## Build steps
 - Build PC as usual.
@@ -47,7 +47,7 @@ The gems `XR` and `OpenXRVk` provide an integration of OpenXR library into O3DE.
 - Run game launcher with the command line options `-rhi=vulkan -openxr=enable`
 - The level will be executed in both PC and Meta Quest 2.
 
-# How to build and run XR natively Meta Quest 2
+# How to build and run OpenXR natively on Meta Quest 2
 
 ## Build steps
 - Download the [Oculus OpenXR Mobile SDK](https://developer.oculus.com/downloads/native-android/) and unzip it here `OpenXRVk\External\OculusOpenXRMobileSDK`.
