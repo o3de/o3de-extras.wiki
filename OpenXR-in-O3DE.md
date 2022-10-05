@@ -1,8 +1,6 @@
 > **Note**
 >
 > This page is work in progress...
-
-> **Note**
 >
 > `XR` and `OpenXRVk` gems are still in **experimental** phase and in early stages of development, their APIs and code are subject to change.
 
@@ -11,23 +9,53 @@ OpenXR is a royalty-free, open standard that provides high-performance access to
 The gems `XR` and `OpenXRVk` provide an integration of OpenXR library into O3DE. `XR` gem is an abstraction layer for any XR platform and `OpenXRVk` gem provides an OpenXR implementation using Vulkan as render backend.
 
 # Features
-- Two modes to run XR: tethered (Link) connection, natively on XR device.
-- O3DE editor's game mode running on XR device (tethered connection only).
-- O3DE game launcher running on XR device.
+- OpenXR running in two ways: using tethered (Link) connection or natively on OpenXR supported device.
+- O3DE editor's game mode running on OpenXR device (tethered connection only).
+- O3DE game launcher running on OpenXR device.
 - Support for Meta Quest 2.
 
-# Hardware requirements
-- Windows PC that meets [O3DE system requirements](https://www.o3de.org/docs/welcome-guide/requirements/)
-- Meta Quest 2
+# System requirements
+- Windows PC with [O3DE system requirements](https://www.o3de.org/docs/welcome-guide/requirements/).
+- Meta Quest 2 with [development mode enabled](https://developer.oculus.com/documentation/native/android/mobile-device-setup/#enable-developer-mode).
 
 # How to set up the environment
 
+- Sync to o3de repo
+- Sync to o3de-extras repo
+- Register `XR` and `OpenXRVk` gems within O3DE
+
 # How to enable XR gems
 
-# How to make required project changes
+- Enable `XR` and `OpenXRVk` gems in your project as usual.
 
-# How to build
+# How to build and run on tethered connection mode
 
-# How to run editor with Meta Quest 2 via tethered connection
+## Build steps
+- Build PC as usual.
+- Connect Meta Quest 2 to the PC and enable Link mode.
+- Open Editor and create a level.
+- Create setreg file to indicate the start up level.
 
-# How to run  with Meta Quest 2 via tethered connection
+## Running OpenXR with the Editor
+- Run Editor with the command line options `-rhi=vulkan -openxr=enable`
+- Open level.
+- Enter game mode.
+- The level will be executed in both PC and Meta Quest 2.
+- Pressing ESC key to exit game mode and stop running on Meta Quest 2.
+
+## Running OpenXR with Game launcher
+- Run game launcher with the command line options `-rhi=vulkan -openxr=enable`
+- The level will be executed in both PC and Meta Quest 2.
+
+# How to build and run XR natively Meta Quest 2
+
+## Build steps
+- Download the [Oculus OpenXR Mobile SDK](https://developer.oculus.com/downloads/native-android/) and unzip it here `OpenXRVk\External\OculusOpenXRMobileSDK`.
+- Build Android using `--oculus-project` option if the target device is Meta Quest 2.
+- Create setreg file to indicate the start up level.
+
+Note: To target XR devices other than Meta Quest 2 build as usual without the `--oculus-project` option. This has only been tested that it builds successfully.
+
+## Running app
+- Connect Meta Quest 2 to the PC and deploy android build as usual.
+- Run app with the command line options `-openxr=enable` <-- Not possible at the moment! Urgent to fix!
