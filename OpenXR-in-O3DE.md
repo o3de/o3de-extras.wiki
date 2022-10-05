@@ -61,13 +61,28 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
 ## Build steps
 - Download the [Oculus OpenXR Mobile SDK](https://developer.oculus.com/downloads/native-android/) and unzip it inside `OpenXRVk` gem in the following folder `OpenXRVk\External\OculusOpenXRMobileSDK`.
 - Make sure to indicate an [initial level](https://docs.o3de.org/docs/user-guide/build/distributable-engine/#optional-create-and-load-an-initial-level) to load.
+- Create `<project-path>/user/Registry/AssetProcessor.setreg` file to generate android assets in the cache:
+````
+{
+    "Amazon": {
+        "AssetProcessor": {
+            "Settings": {
+                "Platforms": {
+                    "android": "enabled"
+                }
+            }
+        }
+    }
+}
+````
 - Connect Meta Quest 2 to the PC.
-- Build and deploy android build with any packaging mode. For details refer to [Build android in different packaging modes](https://github.com/o3de/sig-platform/blob/main/testing-guidance/workflow-tests/android/android-lkg-workflows.md#area-build-android-in-different-packaging-modes).
-  > **IMPORTANT**
-  >
-  > If the target device is **Meta Quest 2** then when running `generate_android_project.py` command use the option `--oculus-project`.
-  > To target other XR devices, do not include `--oculus-project` option.
 - Run Asset Processor and wait for all the assets to be processed.
+- Build and deploy android following [these steps](https://www.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/) with the following alterations:
+  - Use your project instead of `o3de-atom-sampleviewer`.
+  - When running `generate_android_project.py` command use `LOOSE` for `%O3DE_ANDROID_ASSET_MODE%` and add the option `--oculus-project`.
+    > Note:
+    > When targeting OpenXR devices other than Meta Quest 2, do not include `--oculus-project` option.
+  - When running `deploy_android.py` command use `APK` for `%O3DE_ANDROID_DEPLOY_TYPE%`.
 
 ## Running app
 - Run app from the device with the command line option `-openxr=enable` <-- Not possible at the moment without changing code! Urgent to fix!
