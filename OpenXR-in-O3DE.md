@@ -61,13 +61,13 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
 ## Build steps
 - Download the [Oculus OpenXR Mobile SDK](https://developer.oculus.com/downloads/native-android/) and unzip it inside `OpenXRVk` gem in the following folder `OpenXRVk\External\OculusOpenXRMobileSDK`.
 - Make sure to indicate an [initial level](https://docs.o3de.org/docs/user-guide/build/distributable-engine/#optional-create-and-load-an-initial-level) to load.
-- Build Android using `--oculus-project` option if the target device is Meta Quest 2.
+- Connect Meta Quest 2 to the PC.
+- Build and deploy android build with any packaging mode. For details refer to [Build android in different packaging modes](https://github.com/o3de/sig-platform/blob/main/testing-guidance/workflow-tests/android/android-lkg-workflows.md#area-build-android-in-different-packaging-modes).
+  > **IMPORTANT**
+  >
+  > If the target device is **Meta Quest 2** then when running `generate_android_project.py` command use the option `--oculus-project`.
+  > To target other XR devices, do not include `--oculus-project` option.
 - Run Asset Processor and wait for all the assets to be processed.
 
-> **Note**
->
-> To target XR devices other than Meta Quest 2, build android as usual without the `--oculus-project` option. This has only been tested that it builds successfully.
-
 ## Running app
-- Connect Meta Quest 2 to the PC and deploy android build as usual.
-- Run app with the command line options `-openxr=enable` <-- Not possible at the moment without changing code! Urgent to fix!
+- Run app from the device with the command line option `-openxr=enable` <-- Not possible at the moment without changing code! Urgent to fix!
