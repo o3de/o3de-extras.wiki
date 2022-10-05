@@ -54,8 +54,8 @@ The gems `XR` and `OpenXRVk` provide an integration of OpenXR library into O3DE.
 - Build Android using `--oculus-project` option if the target device is Meta Quest 2.
 - Create setreg file to indicate the start up level.
 
-Note: To target XR devices other than Meta Quest 2 build as usual without the `--oculus-project` option. This has only been tested that it builds successfully.
+Note: To target XR devices other than Meta Quest 2, build android as usual without the `--oculus-project` option. This has only been tested that it builds successfully.
 
 ## Running app
 - Connect Meta Quest 2 to the PC and deploy android build as usual.
-- Run app with the command line options `-openxr=enable` <-- Not possible at the moment! Urgent to fix!
+- Run app with the command line options `-openxr=enable` <-- Not possible at the moment without changing code! Urgent to fix!
