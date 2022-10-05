@@ -4,7 +4,7 @@ The gems [XR](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Gems/X
 
 > **IMPORTANT**
 >
-> `XR` and `OpenXRVk` gems are in early stages of development and considered in **experimental** phase . Features, workflows, APIs and code are subject to change.
+> `XR` and `OpenXRVk` gems are in early stages of development and considered in **experimental** phase. Features, workflows, APIs and code are subject to change.
 
 # Features
 - O3DE supports running OpenXR in two ways:
@@ -73,8 +73,8 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
     }
 }
 ````
-- Connect Meta Quest 2 to the PC.
 - Run Asset Processor and wait for all the assets to be processed.
+- Connect Meta Quest 2 to the PC.
 - Build and deploy android following [these steps](https://www.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/) with the following alterations:
   - Use your project instead of `o3de-atom-sampleviewer`.
   - When running `generate_android_project.py` command use `LOOSE` for `%O3DE_ANDROID_ASSET_MODE%` and add the option `--oculus-project`.
