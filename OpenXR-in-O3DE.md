@@ -9,10 +9,15 @@ OpenXR is a royalty-free, open standard that provides high-performance access to
 The gems `XR` and `OpenXRVk` provide an integration of OpenXR library into O3DE. `XR` gem is an abstraction layer for any XR platform and `OpenXRVk` gem provides an OpenXR implementation using Vulkan as render backend.
 
 # Features
-- O3DE running OpenXR in two ways: using tethered (Link) connection or natively on an OpenXR supported device.
+- O3DE supports running OpenXR in two ways:
+  - Running on PC and transmitted to OpenXR device using tethered (Link) connection.
+  - Running natively on OpenXR device.
 - O3DE editor's game mode running on OpenXR device (tethered connection only).
 - O3DE game launcher running on OpenXR device.
 - Support for Meta Quest 2.
+- Head & Hand pose information.
+- Controller input state.
+- Haptic Response.
 
 # System requirements
 - Windows PC with [O3DE system requirements](https://www.o3de.org/docs/welcome-guide/requirements/).
@@ -27,6 +32,7 @@ The gems `XR` and `OpenXRVk` provide an integration of OpenXR library into O3DE.
 # How to enable XR gems
 
 - Enable `XR` and `OpenXRVk` gems in your project as usual.
+- There is a sample project [here](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Projects/OpenXRTest) called `OpenXRTest` which is already setup with `XR` and `OpenXRVk` gems enabled and provides a level called `XR_Office`.
 
 # How to build and run OpenXR using tethered connection
 
@@ -38,8 +44,8 @@ The gems `XR` and `OpenXRVk` provide an integration of OpenXR library into O3DE.
 - Run Editor with the command line options `-rhi=vulkan -openxr=enable`
 - Open a level.
 - Enter game mode.
-- The level will be executed in both PC and Meta Quest 2.
-- Pressing ESC key to exit game mode and stop running on Meta Quest 2.
+- The level will be rendered in both PC and Meta Quest 2.
+- Pressing ESC key will exit game mode and stop rendering on Meta Quest 2.
 
 ## Running OpenXR with Game launcher
 - Connect Meta Quest 2 to the PC and enable Link mode.
