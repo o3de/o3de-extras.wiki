@@ -73,6 +73,16 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
     }
 }
 ````
+- Create `<project-path>/user/Registry/Atom.setreg` file to enable OpenXR:
+````
+{
+    "O3DE": {
+        "Atom": {
+            "OpenXREnable": true
+        }
+    }
+}
+````
 - Run Asset Processor and wait for all the assets to be processed.
 - Connect Meta Quest 2 to the PC.
 - Build and deploy android following [these steps](https://www.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/) with the following alterations:
@@ -83,4 +93,4 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
   - When running `deploy_android.py` command use `APK` for `%O3DE_ANDROID_DEPLOY_TYPE%`.
 
 ## Running app
-- Run app from the device with the command line option `-openxr=enable` <-- Not possible at the moment without changing code! Urgent to fix!
+- Launch app from Meta Quest 2.
