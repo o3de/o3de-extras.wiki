@@ -73,12 +73,15 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
     }
 }
 ````
-- Create `<project-path>/user/Registry/Atom.setreg` file to enable OpenXR:
+- Create `<project-path>/user/Registry/OpenXR.setreg` file to enable OpenXR. You can also set the `ViewResolutionScale` setting per platform to scale down the resolution and gain performance at the cost of picture quality:
 ````
 {
     "O3DE": {
         "Atom": {
-            "OpenXREnable": true
+            "OpenXR": {
+                "Enable": true,
+                "android_ViewResolutionScale": 0.5
+            }
         }
     }
 }
