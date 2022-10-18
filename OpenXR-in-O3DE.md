@@ -101,4 +101,4 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
 # Known Issues
 - Running O3DE editor or launcher with OpenXR enabled and no OpenXR device connected leads to a crash. [#12659](https://github.com/o3de/o3de/issues/12659)
 - 2D rendering (ImGUI, LyShine) is not supported yet on VR.
-- VR render pipeline is currently not optimized to run natively on Quest 2 and therefore FPS can be low. You can use the setting `O3DE/Atom/OpenXR/android_ViewResolutionScale` to lower the resolution and increase the performance on your level.
+- VR render pipeline is currently not optimized to run natively on Quest 2 and therefore FPS can be low. You can use the setting `O3DE/Atom/OpenXR/android_ViewResolutionScale` to lower the resolution and increase the performance of your level.
