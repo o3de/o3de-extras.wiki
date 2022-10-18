@@ -59,7 +59,7 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
 ## Build steps
 - Download the [Oculus OpenXR Mobile SDK](https://developer.oculus.com/downloads/native-android/) and unzip it inside `OpenXRVk` gem in the following folder `OpenXRVk\External\OculusOpenXRMobileSDK`.
 - Make sure to indicate an [initial level](https://docs.o3de.org/docs/user-guide/build/distributable-engine/#optional-create-and-load-an-initial-level) to load.
-- Create `<project-path>/user/Registry/AssetProcessor.setreg` file to generate android assets in the cache:
+- Create `<project-path>/Registry/AssetProcessor.setreg` file to generate android assets in the cache:
 ````
 {
     "Amazon": {
@@ -73,7 +73,7 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
     }
 }
 ````
-- Create `<project-path>/user/Registry/OpenXR.setreg` file to enable OpenXR. You can also set the `ViewResolutionScale` setting per platform to scale down the resolution and gain performance at the cost of picture quality:
+- Create `<project-path>/Registry/OpenXR.setreg` file to enable OpenXR. You can also set the `ViewResolutionScale` setting per platform to scale down the resolution and gain performance at the cost of picture quality:
 ````
 {
     "O3DE": {
