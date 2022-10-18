@@ -97,3 +97,7 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
 
 ## Running app
 - Launch app from Meta Quest 2.
+
+# Known Issues
+- Running O3DE launcher/editor with openxr enable and no openxr device connected leads to a crash. [#12659](https://github.com/o3de/o3de/issues/12659)
+- VR render pipeline is currently not optimized to run natively on Quest 2 and therefore FPS can be low. You can use the setting `"O3DE/Atom/OpenXR/android_ViewResolutionScale"` to lower the resolution and increase the performance on your level.
