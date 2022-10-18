@@ -41,7 +41,7 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
 
 ## Running OpenXR with the Editor
 - Connect Meta Quest 2 to the PC and [launch Quest Link](https://www.meta.com/en-gb/help/quest/articles/headsets-and-accessories/oculus-link/connect-link-with-quest-2/).
-- From command line run the Editor with the following options: `<your project build path>/bin/profile> Editor.exe -rhi=vulkan -openxr=enable`
+- From command line run the Editor with the following options: `<project-build-path>/bin/profile> Editor.exe -rhi=vulkan -openxr=enable`
 - Open a level.
 - Enter game mode pressing `Ctrl+G`.
 - The level will be rendered in both PC and Meta Quest 2.
@@ -49,7 +49,7 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
 
 ## Running OpenXR with Game launcher
 - Connect Meta Quest 2 to the PC and [launch Quest Link](https://www.meta.com/en-gb/help/quest/articles/headsets-and-accessories/oculus-link/connect-link-with-quest-2/).
-- From command line run the Game Launcher with the following options: `<your project build path>/bin/profile> <ProjectName>.GameLauncher.exe -rhi=vulkan -openxr=enable`
+- From command line run the Game Launcher with the following options: `<project-build-path>/bin/profile> <ProjectName>.GameLauncher.exe -rhi=vulkan -openxr=enable`
   > **Note**
   > Make sure to indicate an [initial level](https://docs.o3de.org/docs/user-guide/build/distributable-engine/#optional-create-and-load-an-initial-level) to load.
 - The level will be rendered in both PC and Meta Quest 2.
