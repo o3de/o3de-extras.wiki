@@ -52,16 +52,16 @@ How to do a capture:
     *   With RenderDoc Meta Fork now **you can capture additional GPU info**:
         *   Capture RenderStage data by clicking the meta button in the Event Browser.   
             The render stage data will appear in both the Tile Timeline window and the Tile Browser tab.  
-            **PICTURE HERE**
+            ![renderdoc-1](https://user-images.githubusercontent.com/27999040/199310306-1fb6af8b-c9f8-4684-8834-50e6cbe241a2.png)
         *   Capture render pass timings by clicking the clock button in the Event Browser. RenderDoc will now show you the per-renderpass time.  
             Note: This capture failed during my tests so I wasn't able to capture render pass timings.  
-            **PICTURE HERE**
+            ![renderdoc-2](https://user-images.githubusercontent.com/27999040/199310337-a4999cff-2afa-4128-a590-5482f1cbf261.png)
         *   Capture metrics per draw call by opening Window > Performance Counter Viewer, click on "Capture Counters" button.  
             In the Counters list open Generic > Meta Quest, select the counters you want from the list and click on "Sample counters" button.  
             After replaying the scene on the Quest 2, it will appear a table of metrics. Each row represents a draw call, and you can double click on a row to select the corresponding draw call in the Event Browser.
     *   When finished, check the GPU detailed profiling mode has not been left enabled on the Quest 2 by running "adb shell ovrgpuprofiler -i". If it reports it's enabled, then you can disable it by running "adb shell ovrgpuprofiler -d".
 
-**PICTURE HERE**
+![renderdoc-3](https://user-images.githubusercontent.com/27999040/199310365-732c2658-bbe7-4806-816f-487945f942eb.png)
 
 Useful Links:
 
@@ -105,7 +105,7 @@ How to do **render stage tracing**:
 *   Open the trace by dragging and dropping the trace.html file into Google Chrome.
 *   To disable GPU detailed profiling, run the command 'adb shell ovrgpuprofiler -d'
 
-**PICTURE HERE**
+![gpusystrace](https://user-images.githubusercontent.com/27999040/199310425-b569bcf7-89fa-4f70-a6f6-35c1398cd82e.png)
 
 Useful Links:
 
