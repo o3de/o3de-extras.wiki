@@ -98,6 +98,19 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
 ## Running app
 - Launch app from Meta Quest 2.
 
+# Head & controllers input
+
+When running a level using OpenXR, the device headset input will control the view of the camera. By default the camera location will remain stationary. In order to provide camera movement using the controllers, add the `XRCameraMovementComponent` component to the camera's entity.
+
+Adding the `XRCameraMovementComponent` component will add the following behavior to the camera:
+- With the thumbstick of the left hand controller it will strafe the camera sideways and also move it forward and backwards.
+- With the A and B buttons of the right hand controller it will move the camera down and up respectively.
+- The movement speed and sensitivity can be adjusted modifying the properties of `XRCameraMovementComponent` component.
+
+![image](https://user-images.githubusercontent.com/27999040/199280825-fc0e9165-a552-4090-b7c9-18d1d1c954e7.png)
+
+There is also the option to visualize the location of the controllers in the world. By running the console command `xr_DebugDrawInput true` it will draw one axis in 3D space per controller. There is also a short-cut to toggle it by using the left hand controller: press at the same time `Menu + trigger` buttons.
+
 # Known Issues
 - Running O3DE editor or launcher with OpenXR enabled and no OpenXR device connected leads to a crash. [#12659](https://github.com/o3de/o3de/issues/12659)
 - 2D rendering (ImGUI, LyShine) is not supported yet on VR.
