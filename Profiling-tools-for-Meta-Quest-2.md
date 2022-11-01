@@ -1,8 +1,8 @@
 This document contains a list of tools to do CPU and GPU profiling on the Quest 2. For each tool you'll find steps for how to install them and how to use them.
 
-*   [VrApi Stats](#VrApiStats): Great for getting generic CPU/GPU stats with just looking at the log.
-*   [OVR Metrics app](#OVRMetricsapp): Great for seeing generic CPU/GPU stats of your choice in a HUD inside your app.
-*   [Oculus Developer Hub (ODH)](#OculusDeveloperHub(ODH)): Great for getting lots of CPU/GPU stats live while your app is running with a simple click of a button.
+*   [VrApi Stats](#VrApi-Stats): Great for getting generic CPU/GPU stats with just looking at the log.
+*   [OVR Metrics app](#OVR-Metrics-app): Great for seeing generic CPU/GPU stats of your choice in a HUD inside your app.
+*   [Oculus Developer Hub (ODH)](#Oculus-Developer-Hub-(ODH)): Great for getting lots of CPU/GPU stats live while your app is running with a simple click of a button.
 *   [Perfetto](#Perfetto): Great for capturing and analyzing CPU data in great depth, check where the CPU time is going, see threads running on specific cores and see your app's threads.
 
 Steps to build and run OpenXR gems in O3DE for Quest 2 can be found here: [Build and Run OpenXR in O3DE](https://github.com/o3de/o3de-extras/wiki/Build-and-Run-OpenXR-in-O3DE)
