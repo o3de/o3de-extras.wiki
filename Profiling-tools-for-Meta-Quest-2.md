@@ -129,12 +129,12 @@ How to do trace analysis in Perfetto from ODH:
 4.  In ODH, go to either Device Manager or Performance Analyzertab.
 5.  In the section "Trace Analysis by Perfetto" clicking on "..." > Perfetto settings, you can configure what's going to be captured when recording.
     
-    a)  O3DE doesn't emit Perfetto's ATrace or TrackEvents data yet. But when it does, then use "ATrace Apps" or "TrackEvent" fields to track O3DE with more detailed information.  
+    NOTE:  O3DE doesn't emit Perfetto's ATrace or TrackEvents data yet. But when it does, then use "ATrace Apps" or "TrackEvent" fields to track O3DE with more detailed information.  
         
 6.  Click on the "Record" button. If Trace duration setting was fixed duration it will stopped automatically, otherwise press the stopped button when desired to stop recording.
-7.  When it stops recording, if the "Auto open trace" was enabled, it will automatically open Chrome showing all the info captured.
-    a)  The following picture summarizes the stats found in Perfetto  
-        ![Perfetto stats](https://user-images.githubusercontent.com/27999040/199310096-25f287ec-79c9-4196-baa4-382de9afdc0e.png)
+7.  When it stops recording, if the "Auto open trace" was enabled, it will automatically open Chrome showing all the info captured. The following picture summarizes the stats found in Perfetto
+    
+    ![Perfetto stats](https://user-images.githubusercontent.com/27999040/199310096-25f287ec-79c9-4196-baa4-382de9afdc0e.png)
         
 8.  You can managed the recorded traces clicking on "..." > Recorded Traces button.
 
