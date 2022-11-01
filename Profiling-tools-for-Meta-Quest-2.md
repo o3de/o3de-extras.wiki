@@ -97,11 +97,11 @@ How to use Performance Analyzer:
 4.  In ODH, go to Performance Analyzer  tab
 5.  Click on the play button to start profiling live and gather stats.
 
+![odh](https://user-images.githubusercontent.com/27999040/199310030-cbb64197-a857-4bd5-911a-f5e215fb1ce4.png)
+
 Useful Links:
 
 *   [ODH Performance and Metrics](https://developer.oculus.com/documentation/native/android/ts-odh-logs-metrics/)
-
-![odh](https://user-images.githubusercontent.com/27999040/199310030-cbb64197-a857-4bd5-911a-f5e215fb1ce4.png)
 
 Perfetto
 ========
