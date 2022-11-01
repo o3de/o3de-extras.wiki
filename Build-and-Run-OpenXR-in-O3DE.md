@@ -109,7 +109,7 @@ Adding the `XRCameraMovementComponent` component will add the following behavior
 
 ![image](https://user-images.githubusercontent.com/27999040/199280825-fc0e9165-a552-4090-b7c9-18d1d1c954e7.png)
 
-There is also the option to visualize the location of the controllers in the world. By running the console command `xr_DebugDrawInput true` it will draw one axis in 3D space per controller. There is also a short-cut to toggle it by using the left hand controller: press at the same time `Menu + trigger` buttons.
+There is also the option to visualize the location of the controllers in the world. By running the console command `xr_DebugDrawInput true` it will draw one axis in 3D space per controller. There is also a short-cut to toggle it by using the left hand controller: press at the same time `Menu + Trigger` buttons.
 
 # Known Issues
 - Running O3DE editor or launcher with OpenXR enabled and no OpenXR device connected leads to a crash. [#12659](https://github.com/o3de/o3de/issues/12659)
