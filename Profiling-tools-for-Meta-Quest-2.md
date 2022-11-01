@@ -8,6 +8,7 @@ This document contains a list of tools to do CPU and GPU profiling on the Quest 
 Steps to build and run OpenXR gems in O3DE for Quest 2 can be found here: [Build and Run OpenXR in O3DE](https://github.com/o3de/o3de-extras/wiki/Build-and-Run-OpenXR-in-O3DE)
 
 > **NOTE**
+>
 > To capture more accurate profiling data, run your app on Quest 2 using a **profile build** and run with **rhi-device-validation disabled** (which it's disabled by default on profile).
 
 VrApi Stats
@@ -17,7 +18,7 @@ Meta Quest apps always logs to logcat VrApi stats with basic performance statist
 
 Run "adb logcat -s VrApi" to filter the stats while a meta quest app is running. Example:
 
-> `VrApi:FPS=72,Prd=46ms,Tear=0,Early=72,Stale=0,VSnc=1,Lat=1,Fov=0,CPU4/GPU=2/4,1651/670MHz,OC=FF,TA=0/E0/0,SP=N/F/N,Mem=1804MHz,Free=1642MB,PSM=0,PLS=0,Temp=31.0C/0.0C,TW=3.40ms,App=0.69ms,GD=0.97ms,CPU&GPU=3.86ms,LCnt=3,GPU%=0.37,CPU%=0.08(W0.10)`
+`VrApi:FPS=72,Prd=46ms,Tear=0,Early=72,Stale=0,VSnc=1,Lat=1,Fov=0,CPU4/GPU=2/4,1651/670MHz,OC=FF,TA=0/E0/0,SP=N/F/N,Mem=1804MHz,Free=1642MB,PSM=0,PLS=0,Temp=31.0C/0.0C,TW=3.40ms,App=0.69ms,GD=0.97ms,CPU&GPU=3.86ms,LCnt=3,GPU%=0.37,CPU%=0.08(W0.10)`
 
 Details of what each stat mean can be found in the following link: [VrApi Stats Definition Guide](https://developer.oculus.com/documentation/native/android/ts-logcat-stats/)
 
@@ -106,6 +107,7 @@ Perfetto
 Perfetto is the platform-wide tracing tool introduced in Android 10. It is a sophisticated open-source tracing project for Android, Linux, and Chrome. It offers a superset of data sources compared to Systrace and allows you to record arbitrarily long traces in a protocol buffer binary stream. You can open these traces in the [Perfetto UI](https://ui.perfetto.dev/#!/).
 
 > **NOTE**
+>
 > O3DE does not have instrumentation for Perfetto yet.
 > 
 > In order for events from your app to show up in a Perfetto trace, your app must be annotated either with Perfetto TrackEvents or with ATrace.  
