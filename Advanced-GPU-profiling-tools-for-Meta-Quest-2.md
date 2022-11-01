@@ -9,6 +9,7 @@ A very good video about GPU profiling in Quest: [State of the Art GPU Profiling 
 Steps to build and run OpenXR gems in O3DE for Quest 2 can be found here: [Build and Run OpenXR in O3DE](https://github.com/o3de/o3de-extras/wiki/Build-and-Run-OpenXR-in-O3DE)
 
 > **NOTE**
+>
 > To capture more accurate profiling data, run your app on Quest 2 using a **profile build** and run with **rhi-device-validation disabled** (which it's disabled by default on profile).
 
 RenderDoc Meta Fork
@@ -72,9 +73,11 @@ GPU Systrace
 ============
 
 > **IMPORTANT**
+>
 > Oculus GPU Systrace modifies Android Systrace, which was deprecated and removed from Android SDK Platform-Tools in version 33.0.1 (March 2022). In order to use Oculus GPU Systrace you need Android SDK Platform-Tool 33.0.0 (February 2022) or earlier.
 
 > **WARNING**
+>
 > Systrace does not support Python 3, it requires Python 2.7.
 
 GPU Systrace extends the Android SDK tool Systrace in order to provide low-level GPU pipeline data for apps running on Quest 2. GPU Systrace integrates render stage information into Systrace for a better visualization experience and lets you visualize the GPU and CPU workloads in the same view, allowing you to see how your application’s **CPU and GPU workloads work together**.
@@ -124,7 +127,9 @@ How to do **render stage tracing**:
     *   NOTE: If your app performance is very low you might have to increase the trace time to capture data.
 *   To disable GPU detailed profiling, run the command 'adb shell ovrgpuprofiler -d'
 
-> `Surface 1 | 1216x1344 | color 32bit, depth 24bit, stencil 0 bit, MSAA 4 | 60 128x224 bins | 5.12 ms | 123 stages : Binning : 0.643ms Render : 2.17ms StoreColor : 0.474ms Blit : 0.002ms Preempt : 1.411ms`
+````
+Surface 1 | 1216x1344 | color 32bit, depth 24bit, stencil 0 bit, MSAA 4 | 60 128x224 bins | 5.12 ms | 123 stages : Binning : 0.643ms Render : 2.17ms StoreColor : 0.474ms Blit : 0.002ms Preempt : 1.411ms
+````
 
 How to show **GPU real-time metrics**:
 
@@ -135,11 +140,13 @@ How to show **GPU real-time metrics**:
     For example to show the stats "4) % Texture Fetch Stall" and "6) % Texture L1 Miss" run the command 'ovrgpuprofiler --realtime="4,6"'  
     NOTE: Running 'adb shell ovrgpuprofiler --realtime="4,6"' directly didn't work, ovrgpuprofiler has to be run withing 'adb shell'.
 
-> `% Texture Fetch Stall                      :          ` `2.449`
-> `% Texture L1 Miss                          :         ` `20.338`
->
-> `% Texture Fetch Stall                      :          ` `2.369`
-> `% Texture L1 Miss                          :         ` `20.130`
+````
+% Texture Fetch Stall                      :          2.449
+% Texture L1 Miss                          :         20.338
+
+% Texture Fetch Stall                      :          2.369
+% Texture L1 Miss                          :         20.130
+````
 
 Useful Links:
 
