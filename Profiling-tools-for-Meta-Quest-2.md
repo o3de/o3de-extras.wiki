@@ -50,7 +50,7 @@ How to use **Performance HUD Mode (recommended):**
 
 NOTE: The button "Metrics HUD" in ODH can also be used to control the HUD, but I found it behaves erratically sometimes.
 
-**PICTURE HERE**
+![ovr-1](https://user-images.githubusercontent.com/27999040/199309868-6efe7c85-98cc-4c5f-b153-3dc94b1f2a0c.png)
 
 How to use **Report Mode**:
 
@@ -66,7 +66,7 @@ How to use **Report Mode**:
 
 NOTE: The button "Metrics Recording" in ODH can also be used, but I didn't get it to record the stats when I tried it, it's more reliable to use the app directly.
 
-**PICTURE HERE**
+![ovr-2](https://user-images.githubusercontent.com/27999040/199309922-1c57a3c9-13be-4c0e-b00d-49705e4c6965.png)
 
 You can uninstall OVR Metrics app from your Quest 2 at any time either via ODH (under Device Manager tab > Apps section > click "..." in com.oculus.ovrmonitormetricsservice > uninstall)
 
@@ -101,7 +101,7 @@ Useful Links:
 
 *   [ODH Performance and Metrics](https://developer.oculus.com/documentation/native/android/ts-odh-logs-metrics/)
 
-**PICTURE HERE**
+![odh](https://user-images.githubusercontent.com/27999040/199310030-cbb64197-a857-4bd5-911a-f5e215fb1ce4.png)
 
 Perfetto
 ========
@@ -134,7 +134,7 @@ How to do trace analysis in Perfetto from ODH:
 6.  Click on the "Record" button. If Trace duration setting was fixed duration it will stopped automatically, otherwise press the stopped button when desired to stop recording.
 7.  When it stops recording, if the "Auto open trace" was enabled, it will automatically open Chrome showing all the info captured.
     a)  The following picture summarizes the stats found in Perfetto  
-        **PICTURE HERE** 
+        ![Perfetto stats](https://user-images.githubusercontent.com/27999040/199310096-25f287ec-79c9-4196-baa4-382de9afdc0e.png)
         
 8.  You can managed the recorded traces clicking on "..." > Recorded Traces button.
 
