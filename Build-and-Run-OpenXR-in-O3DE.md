@@ -100,7 +100,7 @@ The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/
 
 # Head & controllers input
 
-When running a level using OpenXR, the device headset input will control the view of the camera. By default the camera location will remain stationary. In order to provide camera movement using the controllers you can add the `XRCameraMovementComponent` component to the camera's entity.
+When running a level using OpenXR the device headset input will control the view of the camera. By default the camera location will remain stationary. In order to provide camera movement using the controllers you can add the `XRCameraMovementComponent` component to the camera's entity.
 
 The `XRCameraMovementComponent` component will provide the following behavior to the camera:
 - With the thumbstick of the left hand controller it will strafe the camera sideways and also move it forward and backwards.
