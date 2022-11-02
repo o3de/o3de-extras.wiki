@@ -100,7 +100,7 @@ How to do **render stage tracing**:
 *   Enable GPU detailed profiling by running the command `adb shell ovrgpuprofiler -e`.
 *   Open your app
 *   In a command line go to "<ANDROID\_SDK\_DIR>/platform-tools/systrace" folder and run `python2 systrace.py --app="<app name>" app renderstage`.  
-    For `<app name>` use your app package name (for example "org.o3de.AtomSampleViewer").
+    For `<app name>` use your app package name (for example "org.o3de.OpenXRTest").
 *   It will start recording data, press Enter to stop. The trace will be saved in  "<ANDROID\_SDK\_DIR>/platform-tools/systrace/trace.html"
 *   Open the trace by dragging and dropping the trace.html file into Google Chrome.
 *   To disable GPU detailed profiling, run the command `adb shell ovrgpuprofiler -d`
@@ -136,7 +136,7 @@ How to show **GPU real-time metrics**:
 *   Connect Quest 2 to PC
 *   Run the command `adb shell ovrgpuprofiler -m` will print the list of all real-time metrics that the tool supports. Pick the numbers of the metrics you want to enable.
 *   Open your app
-*   Enter `adb shell` from a command line and then run the command `ovrgpuprofiler --realtime="STATS\_NUMBER\_LIST"`.  
+*   Enter `adb shell` from a command line and then run the command `ovrgpuprofiler --realtime="STATS_NUMBER_LIST"`.  
     For example to show the stats "4) % Texture Fetch Stall" and "6) % Texture L1 Miss" run the command `ovrgpuprofiler --realtime="4,6"`  
     NOTE: Running `adb shell ovrgpuprofiler --realtime="4,6"` directly didn't work, ovrgpuprofiler has to be run withing `adb shell`.
 
