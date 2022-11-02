@@ -2,7 +2,7 @@ This document contains a list of tools to do advanced GPU profiling on the Quest
 
 *   [RenderDoc Meta Fork](#RenderDoc-Meta-Fork): Great for capturing and analyzing GPU data in great depth, see a trace of your frame, view all drawcalls sent to the GPU, get render stages info with times from the tile render GPU.
 *   [GPU Systrace](#GPU-Systrace): Great for getting render stages info with times from the tile render GPU. This is the only tool that can visualize GPU and CPU work concurrently.
-*   [ovrgpuprofiler](#ovrgpuprofiler): Great for getting render stages info with times from the tile render GPU. It also reports generic GPU stats. Since it's a simple command line tool, it could be used in AR to discover sudden changes in performance caused by PRs.
+*   [ovrgpuprofiler](#ovrgpuprofiler): Great for getting render stages info with times from the tile render GPU. It also reports generic GPU stats. Since it's a simple command line tool, it could be used in Automatic Review (AR) to discover sudden changes in performance caused by PRs.
 
 A very good video about GPU profiling in Quest: [State of the Art GPU Profiling on Quest](https://www.youtube.com/watch?v=0qMyqYiqnvk).
 
