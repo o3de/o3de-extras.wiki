@@ -59,7 +59,7 @@ How to do a capture:
         *   Capture metrics per draw call by opening Window > Performance Counter Viewer, click on "Capture Counters" button.  
             In the Counters list open Generic > Meta Quest, select the counters you want from the list and click on "Sample counters" button.  
             After replaying the scene on the Quest 2, it will appear a table of metrics. Each row represents a draw call, and you can double click on a row to select the corresponding draw call in the Event Browser.
-    *   When finished, check the GPU detailed profiling mode has not been left enabled on the Quest 2 by running "adb shell ovrgpuprofiler -i". If it reports it's enabled, then you can disable it by running "adb shell ovrgpuprofiler -d".
+    *   When finished, check the GPU detailed profiling mode has not been left enabled on the Quest 2 by running `adb shell ovrgpuprofiler -i`. If it reports it's enabled, then you can disable it by running `adb shell ovrgpuprofiler -d`.
 
 ![renderdoc-3](https://user-images.githubusercontent.com/27999040/199310365-732c2658-bbe7-4806-816f-487945f942eb.png)
 
@@ -87,8 +87,8 @@ With GPU Systrace we can obtain **Render Stage tracing** metrics from the GPU, g
 Installation:
 
 *   Systrace requires Python 2.7 with the following modules installed:
-    *   win32con: You can install it with the command 'pip2 install pypiwin32'
-    *   six: You can install it with the command 'pip2 install six'
+    *   win32con: You can install it with the command `pip2 install pypiwin32`
+    *   six: You can install it with the command `pip2 install six`
 *   Check your "<ANDROID\_SDK\_DIR\>/platform-tools" folder contains the folder "systrace". If it doesn't then download [Android SDK platform-tools version 33.0.0](https://dl.google.com/android/repository/platform-tools_r33.0.0-windows.zip) and override your platform-tools folder with it.
 *   Download [GPU systrace](https://developer.oculus.com/downloads/package/gpu-systrace/).
 *   Unzip it and copy the files into your "<ANDROID\_SDK\_DIR>/platform-tools/systrace/catapult/systrace/systrace" folder. Replace the file if it already exists.
@@ -97,13 +97,13 @@ Installation:
 How to do **render stage tracing**:
 
 *   Connect Quest 2 to PC
-*   Enable GPU detailed profiling by running the command 'adb shell ovrgpuprofiler -e'.
+*   Enable GPU detailed profiling by running the command `adb shell ovrgpuprofiler -e`.
 *   Open your app
-*   In a command line go to "<ANDROID\_SDK\_DIR>/platform-tools/systrace" folder and run "python2 systrace.py --app="<app name>" app renderstage".  
-    For <app name> use your app package name (for example "org.o3de.AtomSampleViewer").
+*   In a command line go to "<ANDROID\_SDK\_DIR>/platform-tools/systrace" folder and run `python2 systrace.py --app="<app name>" app renderstage`.  
+    For `<app name>` use your app package name (for example "org.o3de.AtomSampleViewer").
 *   It will start recording data, press Enter to stop. The trace will be saved in  "<ANDROID\_SDK\_DIR>/platform-tools/systrace/trace.html"
 *   Open the trace by dragging and dropping the trace.html file into Google Chrome.
-*   To disable GPU detailed profiling, run the command 'adb shell ovrgpuprofiler -d'
+*   To disable GPU detailed profiling, run the command `adb shell ovrgpuprofiler -d`
 
 ![gpusystrace](https://user-images.githubusercontent.com/27999040/199310425-b569bcf7-89fa-4f70-a6f6-35c1398cd82e.png)
 
@@ -120,12 +120,12 @@ Ovrgpuprofiler is a low level CLI tool on Oculus Quest that provides access to d
 How to do **render stage tracing**:
 
 *   Connect Quest 2 to PC
-*   Enable GPU detailed profiling by running the command 'adb shell ovrgpuprofiler -e'.
+*   Enable GPU detailed profiling by running the command `adb shell ovrgpuprofiler -e`.
 *   Open your app
-*   Run 'adb shell ovrgpuprofiler --trace' to do the trace.
-    *   Default duration is 0.1 second but the '-trace' option can receive number of seconds as argument, for example '--trace=2' would do a trace of 2 seconds.
+*   Run `adb shell ovrgpuprofiler --trace` to do the trace.
+    *   Default duration is 0.1 second but the `-trace` option can receive number of seconds as argument, for example `--trace=2` would do a trace of 2 seconds.
     *   NOTE: If your app performance is very low you might have to increase the trace time to capture data.
-*   To disable GPU detailed profiling, run the command 'adb shell ovrgpuprofiler -d'
+*   To disable GPU detailed profiling, run the command `adb shell ovrgpuprofiler -d`
 
 ````
 Surface 1 | 1216x1344 | color 32bit, depth 24bit, stencil 0 bit, MSAA 4 | 60 128x224 bins | 5.12 ms | 123 stages : Binning : 0.643ms Render : 2.17ms StoreColor : 0.474ms Blit : 0.002ms Preempt : 1.411ms
@@ -134,11 +134,11 @@ Surface 1 | 1216x1344 | color 32bit, depth 24bit, stencil 0 bit, MSAA 4 | 60 128
 How to show **GPU real-time metrics**:
 
 *   Connect Quest 2 to PC
-*   Run the command 'adb shell ovrgpuprofiler -m' will print the list of all real-time metrics that the tool supports. Pick the numbers of the metrics you want to enable.
+*   Run the command `adb shell ovrgpuprofiler -m` will print the list of all real-time metrics that the tool supports. Pick the numbers of the metrics you want to enable.
 *   Open your app
-*   Enter 'adb shell' from a command line and then run the command 'ovrgpuprofiler --realtime="STATS\_NUMBER\_LIST"'.  
-    For example to show the stats "4) % Texture Fetch Stall" and "6) % Texture L1 Miss" run the command 'ovrgpuprofiler --realtime="4,6"'  
-    NOTE: Running 'adb shell ovrgpuprofiler --realtime="4,6"' directly didn't work, ovrgpuprofiler has to be run withing 'adb shell'.
+*   Enter `adb shell` from a command line and then run the command `ovrgpuprofiler --realtime="STATS\_NUMBER\_LIST"`.  
+    For example to show the stats "4) % Texture Fetch Stall" and "6) % Texture L1 Miss" run the command `ovrgpuprofiler --realtime="4,6"`  
+    NOTE: Running `adb shell ovrgpuprofiler --realtime="4,6"` directly didn't work, ovrgpuprofiler has to be run withing `adb shell`.
 
 ````
 % Texture Fetch Stall                      :          2.449
