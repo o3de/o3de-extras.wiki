@@ -123,7 +123,7 @@ How to do **render stage tracing**:
 *   Enable GPU detailed profiling by running the command `adb shell ovrgpuprofiler -e`.
 *   Open your app
 *   Run `adb shell ovrgpuprofiler --trace` to do the trace.
-    *   Default duration is 0.1 second but the `-trace` option can receive number of seconds as argument, for example `--trace=2` would do a trace of 2 seconds.
+    *   Default duration is 0.1 second but the `--trace` option can receive number of seconds as argument, for example `--trace=2` would do a trace of 2 seconds.
     *   NOTE: If your app performance is very low you might have to increase the trace time to capture data.
 *   To disable GPU detailed profiling, run the command `adb shell ovrgpuprofiler -d`
 
