@@ -107,7 +107,7 @@ The `XR Camera Movement` component will provide the following behavior to the ca
 - With the A and B buttons of the right hand controller it will move the camera down and up respectively.
 - The movement speed and sensitivity can be adjusted modifying the properties of `XR Camera Movement` component.
 
-![image](https://user-images.githubusercontent.com/27999040/199280825-fc0e9165-a552-4090-b7c9-18d1d1c954e7.png)
+![image](https://user-images.githubusercontent.com/27999040/199464203-3aed660c-e1f7-400c-9a5c-2b6d2fd9ce68.png)
 
 There is also the option to visualize the location of the controllers in the world. By running the console command `xr_DebugDrawInput true` it will draw one axis in 3D space per controller. There is also a short-cut to toggle it by using the left hand controller: press at the same time `Menu + Trigger` buttons.
 
