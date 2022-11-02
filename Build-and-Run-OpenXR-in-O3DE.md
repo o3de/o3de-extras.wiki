@@ -31,7 +31,7 @@ The gems [XR](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Gems/X
 
 Once the gems are registered within O3DE you can enable `XR` and `OpenXRVk` gems in your project as usual with project manager or command line. For details refer to [Adding and Removing Gems](https://www.o3de.org/docs/user-guide/project-config/add-remove-gems/).
 
-The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Projects/OpenXRTest) is already setup with `XR` and `OpenXRVk` gems enabled and provides a test level called `XR_Office`.
+The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Projects/OpenXRTest) is already setup with `XR` and `OpenXRVk` gems enabled and provides test levels (`DefaultLevel` and `XR_Office`).
 
 # How to build and run OpenXR using tethered connection
 
