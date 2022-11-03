@@ -23,9 +23,13 @@ The gems [XR](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Gems/X
 
 # How to set up the environment
 
-- Set up [o3de](https://github.com/o3de/o3de) from GitHub. For details refer to [Setting up O3DE from GitHub](https://o3de.org/docs/welcome-guide/setup/setup-from-github/).
-- Set up [o3de-extras](https://github.com/aws-lumberyard-dev/o3de-extras) from GitHub. For details refer to [O3DE-Extras readme](https://github.com/aws-lumberyard-dev/o3de-extras#readme).
-- Register `XR` and `OpenXRVk` gems within O3DE: `scripts\o3de.bat register -gp <your path to o3de-extras>/Gems/<gem name>`
+- Set up [o3de](https://github.com/o3de/o3de) from GitHub and sync to the `development` branch. For details refer to [Setting up O3DE from GitHub](https://o3de.org/docs/welcome-guide/setup/setup-from-github/).
+- Set up [o3de-extras](https://github.com/aws-lumberyard-dev/o3de-extras) from GitHub and sync to the `development` branch. For details refer to [O3DE-Extras readme](https://github.com/aws-lumberyard-dev/o3de-extras#readme).
+- Register `XR` and `OpenXRVk` gems within O3DE: 
+  ````
+  >scripts\o3de.bat register -gp <your path to o3de-extras>/Gems/XR
+  >scripts\o3de.bat register -gp <your path to o3de-extras>/Gems/OpenXRVk
+  ````
 
 # How to enable XR gems
 
