@@ -4,7 +4,7 @@ The gems [XR](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Gems/X
 
 > **IMPORTANT**
 >
-> `XR` and `OpenXRVk` gems are in early stages of development and considered in **experimental** phase. Features, workflows, APIs and code are subject to change.
+> `XR` and `OpenXRVk` gems are in early stages of development and considered **proof of concept**. Features, workflows, APIs and code are subject to change.
 
 # Features
 - O3DE supports running OpenXR in two ways:
