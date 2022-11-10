@@ -116,6 +116,6 @@ The `XR Camera Movement` component will provide the following behavior to the ca
 There is also the option to visualize the location of the controllers in the world. By running the console command `xr_DebugDrawInput true` it will draw one axis in 3D space per controller. There is also a short-cut to toggle it by using the left hand controller pressing at the same time the `Menu` and `Trigger` buttons.
 
 # Known Issues
-- Running O3DE editor or launcher with OpenXR enabled and no OpenXR device connected leads to a crash. [#12659](https://github.com/o3de/o3de/issues/12659)
+- Running O3DE editor or launcher with OpenXR enabled and no OpenXR device connected leads to a crash. Quest 2 needs to be connected to the PC and with Quest Link launched. [#12659](https://github.com/o3de/o3de/issues/12659)
 - 2D rendering (ImGUI, LyShine) is not supported yet on VR.
 - VR render pipeline is currently not optimized to run natively on Quest 2 and therefore FPS can be low. You can use the setting `O3DE/Atom/OpenXR/android_ViewResolutionScale` to lower the resolution and increase the performance of your level.
