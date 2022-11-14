@@ -21,7 +21,7 @@ The gems [XR](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Gems/X
 - Windows PC with [O3DE system requirements](https://www.o3de.org/docs/welcome-guide/requirements/).
 - Meta Quest 2 with [development mode enabled](https://developer.oculus.com/documentation/native/android/mobile-device-setup/#enable-developer-mode).
 - USB cable meeting USB 3.0+ requirement of data speed for using tethered (Link) connection.
-- Latest GPU drivers.
+- Latest GPU drivers installed on PC.
 
 # How to set up the environment
 
