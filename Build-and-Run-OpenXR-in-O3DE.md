@@ -119,4 +119,4 @@ There is also the option to visualize the location of the controllers in the wor
 
 # Known Issues/Limitations
 - 2D rendering (ImGUI, LyShine) is not supported yet on VR.
-- VR render pipeline is currently not optimized to run natively on Quest 2 and therefore FPS can be low. You can use the setting `O3DE/Atom/OpenXR/android_ViewResolutionScale` to lower the resolution and increase the performance of your level.
+- VR render pipeline is currently not optimized to run natively on Quest 2 and therefore FPS can be low. You can use the setting `O3DE/Atom/OpenXR/android_ViewResolutionScale` to lower the resolution and increase the performance of your level. This render pipeline is also quite lean and mainly focusses on rendering the mesh with simple lights and PBR based BRDF shading model. It currently does not have other features like Shadows, Reflections, various types of post processes (other than tonemaping), etc. The plan is to slowly add a cheaper and more tbdr hardware based optimized version of these features based on our use case. 
