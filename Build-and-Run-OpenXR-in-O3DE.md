@@ -1,6 +1,6 @@
 OpenXR is a royalty-free, open standard that provides high-performance access to Augmented Reality (AR) and Virtual Reality (VR)—collectively known as XR—platforms and devices. OpenXR can be seen as a mechanism for interacting with VR/AR systems in a platform-agnostic way.
 
-The gems [XR](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Gems/XR) and [OpenXRVk](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Gems/OpenXRVk) provide an integration of OpenXR library into O3DE. `XR` gem is an abstraction layer for any XR platform and `OpenXRVk` gem provides an OpenXR implementation using Vulkan as render backend.
+The gems [XR](https://github.com/o3de/o3de-extras/tree/development/Gems/XR) and [OpenXRVk](https://github.com/o3de/o3de-extras/tree/development/Gems/OpenXRVk) provide an integration of OpenXR library into O3DE. `XR` gem is an abstraction layer for any XR platform and `OpenXRVk` gem provides an OpenXR implementation using Vulkan as render backend.
 
 > **IMPORTANT**
 >
@@ -26,7 +26,7 @@ The gems [XR](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Gems/X
 # How to set up the environment
 
 - Set up [o3de](https://github.com/o3de/o3de) from GitHub and sync to the `development` branch. For details refer to [Setting up O3DE from GitHub](https://o3de.org/docs/welcome-guide/setup/setup-from-github/).
-- Set up [o3de-extras](https://github.com/aws-lumberyard-dev/o3de-extras) from GitHub and sync to the `development` branch. For details refer to [O3DE-Extras readme](https://github.com/aws-lumberyard-dev/o3de-extras#readme).
+- Set up [o3de-extras](https://github.com/o3de/o3de-extras) from GitHub and sync to the `development` branch. For details refer to [O3DE-Extras readme](https://github.com/o3de/o3de-extras#readme).
 - Register `XR` and `OpenXRVk` gems within O3DE: 
   ````
   >scripts\o3de.bat register -gp <your path to o3de-extras>/Gems/XR
@@ -37,7 +37,7 @@ The gems [XR](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Gems/X
 
 Once the gems are registered within O3DE you can enable `XR` and `OpenXRVk` gems in your project as usual with project manager or command line. For details refer to [Adding and Removing Gems](https://www.o3de.org/docs/user-guide/project-config/add-remove-gems/).
 
-The project [OpenXRTest](https://github.com/aws-lumberyard-dev/o3de-extras/tree/main/Projects/OpenXRTest) is already setup with `XR` and `OpenXRVk` gems enabled and provides test levels (`DefaultLevel` and `XR_Office`).
+The project [OpenXRTest](https://github.com/o3de/o3de-extras/tree/development/Projects/OpenXRTest) is already setup with `XR` and `OpenXRVk` gems enabled and provides test levels (`DefaultLevel` and `XR_Office`).
 
 # How to build and run OpenXR using tethered connection
 
