@@ -4,5 +4,5 @@ For Gem project setup, please refer to the project [README](https://github.com/o
 
 #### ROS 2 Gem releases
 
-* [Release checklist](https://github.com/o3de/o3de-extras/wiki/ros2/release-checklist)
-* [1.0 release test matrix](https://github.com/o3de/o3de-extras/wiki/ros2/release-tests/1.0)
+* [Release checklist](https://github.com/o3de/o3de-extras/wiki/ROS2-Gem/release-checklist)
+* [1.0 release test matrix](https://github.com/o3de/o3de-extras/wiki/ROS2-Gem/release-tests/1.0)
