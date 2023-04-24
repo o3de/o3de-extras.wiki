@@ -14,9 +14,9 @@
 
 | Objective | Test ID | Test description | Pass criteria | Passed | Comments |   
 | --------- | ------- | ---------------- | ------------- | ------ | -------- |
-| Creating a template project | CREATE1 | Follow instructions to create a new project based on [ROS2SampleTemplate](https://github.com/o3de/o3de-extras/tree/development/Templates/Ros2ProjectTemplate) | Instructions are clear / no errors occur / the project builds / Editor runs |  |  |  
-|  | CREATE2 | Follow instructions to create a new project base on https://github.com/o3de/o3de-extras/tree/development/Templates/Ros2FleetRobotTemplate  | Instructions are clear / no errors occur / the project builds / Editor runs |  |  |
-| ROS 2 Connectivity | MIDDLEWARE1 | Check whether basic topics are published from an empty simulation | See if '/clock', '/tf', '/tf_static' are present in 'ros2 topic list' output  |  |  |
+| Creating a template project | CORE_CREATE_PROJECT_SIMPLE | Follow instructions to create a new project based on [ROS2SampleTemplate](https://github.com/o3de/o3de-extras/tree/development/Templates/Ros2ProjectTemplate) | Instructions are clear / no errors occur / the project builds / Editor runs |  |  |  
+|  | CORE_CREATE_PROJECT_FLEET | Follow instructions to create a new project base on https://github.com/o3de/o3de-extras/tree/development/Templates/Ros2FleetRobotTemplate  | Instructions are clear / no errors occur / the project builds / Editor runs |  |  |
+| ROS 2 Connectivity | CORE_MIDDLEWARE_WORKS | Check whether basic topics are published from an empty simulation | See if '/clock', '/tf', '/tf_static' are present in 'ros2 topic list' output  |  |  |
 
 ## Feature tests
 
